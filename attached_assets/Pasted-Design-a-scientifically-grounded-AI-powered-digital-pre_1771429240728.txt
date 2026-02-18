@@ -1,0 +1,347 @@
+Design a scientifically grounded AI-powered digital preventive health system that connects users to nature using real-time biofeedback, GPS environmental context, and adaptive AI-driven personalization.
+
+🔹 PRODUCT VISION
+
+Design a complex, next-generation digital wellbeing platform that:
+
+Adapts to user’s physiological and psychological state in real-time
+
+Uses HRV and biofeedback to dynamically adjust experience
+
+Integrates GPS-based environmental awareness
+
+Generates AI-personalized nature-connection protocols
+
+Offers both outdoor real-world mode and immersive 3D virtual indoor mode
+
+Operates as a preventive health system
+
+Is scientifically credible and research-aligned
+
+Tone:
+Calm, natural, scientific, premium, minimal, trustworthy
+Target users: Urban professionals (25–50), corporate wellbeing users, stress-reduction seekers
+
+🔹 DESIGN SYSTEM REQUIREMENTS
+
+Style direction:
+
+Nature-inspired UI (forest green, soft earth tones, muted blue, warm beige)
+
+Soft gradients resembling sunrise/sunset
+
+Clean medical-grade typography (Inter / SF Pro style)
+
+Organic shapes (rounded corners, fluid transitions)
+
+Minimal cognitive load
+
+Biometric visualization elements
+
+Calm animations
+
+Spatial audio indicators
+
+3D immersive nature mode UI
+
+UX must feel:
+Apple Health × Headspace × WHOOP × Calm × Spatial AR experience
+
+🔹 CORE MODULES TO DESIGN
+1️⃣ ONBOARDING FLOW
+
+Design:
+
+Welcome screen
+
+Scientific credibility screen
+
+Consent + GDPR data agreement
+
+Device integration (Smartwatch, Camera PPG)
+
+Baseline HRV measurement screen
+
+Psychological baseline questionnaire
+
+Mood baseline capture
+
+Nature-connection preference setup
+
+Location permission setup
+
+Personal goal selection (stress reduction, focus, recovery, burnout prevention)
+
+2️⃣ REAL-TIME BIOFEEDBACK DASHBOARD
+
+Include:
+
+Live PPG heart rate display
+
+HRV index visualization
+
+Stress vs Recovery meter
+
+Breathing rhythm detection visual
+
+Optional sensors:
+
+Skin conductance
+
+Body temperature
+
+Live AI state detection label:
+
+“Calm”
+
+“Elevated Stress”
+
+“Recovery Mode”
+
+“Cognitive Overload”
+
+Adaptive experience recommendation card
+
+Quick-start experience button
+
+Visual style:
+Circular organic biometrics, subtle pulsing animation
+
+3️⃣ AI ADAPTIVE ENGINE UI
+
+Design interface for:
+
+AI-generated daily protocol
+
+Personalized nature immersion sequence
+
+Adaptive session generator
+
+Longitudinal learning timeline
+
+Stress pattern prediction chart
+
+AI reasoning transparency panel
+
+“Why this recommendation?” explanation screen
+
+Include:
+Scientific confidence score
+HRV trend impact visualization
+
+4️⃣ OUTDOOR NATURE-CONNECTED MODE
+
+Design:
+
+GPS-based environmental awareness screen
+
+Green area detection display
+
+Noise level overlay
+
+Air quality indicator
+
+Movement-based interaction UI
+
+Real-time adaptation of:
+
+Soundscape
+
+Visual overlay
+
+Breathing guidance
+
+Geo-responsive protocol screen
+
+Session progress tracker
+
+Include:
+Map + nature heatmap visualization
+
+5️⃣ 3D VIRTUAL NATURE MODE (INDOOR)
+
+Design:
+
+Immersive 3D forest/mountain/river environment
+
+Spatial audio controls
+
+Generative visuals
+
+Biofeedback-driven environment changes:
+
+Trees move slower when HRV improves
+
+Sky color shifts based on stress
+
+Ambient sound adapts to breathing rhythm
+
+VR-lite experience (mobile gyroscope-based)
+
+Include:
+Minimal UI overlay
+Immersive mode toggle
+
+6️⃣ LOGGING & WELLBEING PROFILE
+
+Design:
+
+Time-based physiological data storage
+
+HRV trend graph
+
+Mood journal input
+
+Reflection log
+
+Effect visualization:
+
+Before session vs After session
+
+Personal wellbeing profile dashboard
+
+Nature connection index
+
+Weekly adaptive report
+
+Long-term resilience score
+
+7️⃣ RESEARCH & VALIDATION MODULE
+
+Design:
+
+HRV-based stress model explanation screen
+
+Research backing screen
+
+Psychophysiological validation summary
+
+Impact measurement dashboard
+
+Pilot study tracking mode
+
+Export anonymized data option
+
+8️⃣ CORPORATE / PREVENTIVE HEALTH MODE
+
+Design:
+
+Corporate dashboard
+
+Anonymous wellbeing aggregation
+
+Stress heatmap (organization level)
+
+Preventive intervention recommendations
+
+Insurance integration view
+
+Smart city integration concept UI
+
+🔹 SYSTEM ARCHITECTURE VISUALIZATION
+
+Design visual diagrams for:
+
+Biofeedback data flow
+
+AI adaptive engine
+
+Cloud storage architecture
+
+Wearable integration
+
+Camera-based PPG processing flow
+
+GDPR data protection flow
+
+Encrypted storage visualization
+
+🔹 TECHNICAL VISUALIZATION PANELS
+
+Include UI explaining:
+
+PPG signal extraction model
+
+HRV calculation method
+
+AI personalization logic
+
+Longitudinal learning model
+
+Adaptive sound generation logic
+
+Biofeedback-driven generative engine
+
+🔹 DATA PROTECTION & GDPR UI
+
+Design:
+
+Transparent data usage screen
+
+Data download option
+
+Delete account option
+
+Encryption explanation
+
+Biometric data consent manager
+
+Cloud storage transparency panel
+
+🔹 INNOVATION HIGHLIGHT
+
+Design special screen showcasing:
+
+HRV-driven adaptive soundscape engine
+
+AI-composed personal nature protocols
+
+Generative biofeedback environment
+
+Validated psychophysiological impact measurement
+
+Research-based innovation badge
+
+🔹 DELIVERABLE FORMAT REQUIREMENT
+
+Design should include:
+
+Complete mobile app UI (Android + iOS style neutral)
+
+Smartwatch interface screens
+
+Biofeedback visual UI
+
+System architecture diagrams
+
+AI logic visualization
+
+UX flow diagrams
+
+Prototype-ready design
+
+Dark and light mode
+
+Micro-interaction animations
+
+🔹 USER JOURNEY FLOW
+
+Create full journey:
+
+Onboarding → Baseline measurement → AI protocol → Outdoor session → HRV improvement → Logging → Long-term adaptation → Predictive prevention → Corporate reporting
+
+🔹 EMOTIONAL DESIGN GOAL
+
+The user should feel:
+
+Calm
+
+Supported
+
+Scientifically safe
+
+Connected to nature
+
+In control
+
+Progress-aware
